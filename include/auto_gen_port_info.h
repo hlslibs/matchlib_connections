@@ -4,9 +4,9 @@
  *                                                                        *
  *  Software Version: 2026.3                                              *
  *                                                                        *
- *  Release Date    : Sun Oct  4 21:29:21 PDT 2026                        *
+ *  Release Date    : Tue Nov 17 15:10:29 PST 2026                        *
  *  Release Type    : Production Release                                  *
- *  Release Build   : 2026.3.1                                            *
+ *  Release Build   : 2026.3.2                                            *
  *                                                                        *
  *  Copyright 2023 Siemens                                                *
  *                                                                        *
